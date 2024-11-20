@@ -20,9 +20,9 @@
 **<h3 align="left">Rapid Fire</h3>**
 
 - 💼 I'm currently working on: **💻 MLOps Architecture for Large Synthetic Data**
-- 🌱 I'm currently learning: **📚 Exploring Golang and Distributed GPU Managment**
+- 🌱 I'm currently learning: **📚 Exploring Golang and Distributed GPU Management**
 - 💬 Ask me about: **💡 AI, Synthetic Data, APIs, Clouds, MLOPs and Traveling**
-- ⚡ Fun fact: **I fixed a code bug on a ferry amid cyclonic waves!**
+- ⚡ Fun fact: **I fixed a code bug on a ferry amid cyclonic waves to calm my nerves!**
 - 📂 Portfolio: **<a href="https://shamiulshifat.wordpress.com/" target="_blank">https://shamiulshifat.wordpress.com/</a>**
 - 📝 Blog: **<a href="https://shamiulshifat.wordpress.com/" target="_blank">https://shamiulshifat.wordpress.com/</a>**
 
