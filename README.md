@@ -74,9 +74,6 @@ flowchart LR
 | `2026 → now` | `BDA-26` | **Lead AI Platform Engineer** · Betterdata AI, Singapore (remote)<br/><sub>Taking AI platform infrastructure from research to production. Reliable MLOps, secure deployment paths, synthetic data for enterprises.</sub> | 🟢 **Boarding** |
 | `2022 → 2026` | `BDA-22` | **Machine Learning Engineer** · Betterdata AI<br/><sub>Designed and built the software and MLOps architecture: ingestion, generative training, generation, evaluation and serving. Led customer deployments on public cloud, private cloud and on-premises. Worked on the security architecture behind the IMDA approval.</sub> | ✅ Landed |
 | `2022` | `BDA-T1` | **ML Engineer Trainee** · Betterdata AI<br/><sub>Started as a trainee and was promoted to full-time engineer.</sub> | ✅ Landed |
-| `2015 → 2022` | `RSH-15` | **Data Science & Deep Learning Researcher** · Independent, Rajshahi<br/><sub>Self-directed deep learning: CNNs, NLP, time series and Kaggle competitions.</sub> | ✅ Landed |
-| `2020` | `QTM-20` | **Data Analyst Intern** · Quantium (virtual, London)<br/><sub>A 12-week data analytics programme.</sub> | ✅ Landed |
-| `2020` | `MSF-20` | **Engineering Virtual Experience** · Microsoft<br/><sub>A 12-week engineering programme.</sub> | ✅ Landed |
 | `2019 → 2020` | `UF-30` | **International Ambassador** · United For 2030, London | ✅ Landed |
 | `2018 → 2019` | `HLT-18` | **Campus Director** · Hult Prize Foundation, RUET<br/><sub>Formally recognised for leadership and community mobilisation.</sub> | ✅ Landed |
 | `2016 → 2021` | `RUET-16` | **BE, Electronics & Telecommunication Engineering** · RUET<br/><sub>First Class. Research on AI for next-generation wireless communication.</sub> | 🎓 Landed |
