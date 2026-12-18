@@ -1,44 +1,141 @@
-![Hi there, I'm Shifat 👋](https://as2.ftcdn.net/v2/jpg/05/67/40/31/1000_F_567403147_WjV5fqGRjjPUkBOnXaaREKgVjZMC12M7.jpg)
-
-![Profile views](https://komarev.com/ghpvc/?username=shamiulshifat&label=Profile%20views&color=0e75b6&style=flat)
-
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        Hi there, I'm Shifat 👋
-      </h1>
-    </summary>
-  </ul>
-</div>
-
-**<h3 align="left">Connect with me:</h3>** 
-<p align="left"><a href="https://www.linkedin.com/in/shamiul-islam-shifat" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.behance.net/shamiulshifat" target="_blank"><img src="https://img.shields.io/badge/-Behance-blue?style=for-the-badge&logo=behance&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.instagram.com/shamiul_islam_shifat" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://github.com/shamiulshifat" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a></p>
-
- **<h3 align="left">🚀 MLOps Engineer | Architecting Scalable, Resilient ML Pipelines | Kubernetes & Cloud Devotee | Bridging Data & Deployment for Seamless AI Integration 🌐</h3>**
-
-**<h3 align="left">Rapid Fire</h3>**
-
-- 💼 I'm currently working on: **💻 MLOps Architecture for Large Synthetic Data**
-- 🌱 I'm currently learning: **📚 Exploring Golang and Distributed GPU Management**
-- 💬 Ask me about: **💡 AI, Synthetic Data, APIs, Clouds, MLOPs and Traveling**
-- ⚡ Fun fact: **I fixed a code bug on a ferry amid cyclonic waves to calm my nerves!**
-- 📂 Portfolio: **<a href="https://shamiulshifat.wordpress.com/" target="_blank">https://shamiulshifat.wordpress.com/</a>**
-- 📝 Blog: **<a href="https://shamiulshifat.wordpress.com/" target="_blank">https://shamiulshifat.wordpress.com/</a>**
-
-
- **<h3 align="left">Skills</h3>**
-
-<table style="width: 100%; border: 0px solid white;"><tr><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/JavaScript-F7DF1C?logo=javascript&logoColor=white" height="32" alt="JavaScript"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" height="32" alt="React"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="32" alt="TypeScript"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Node.js-8CC84B?logo=node.js&logoColor=white" height="32" alt="Node.js"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white" height="32" alt="Tailwind CSS"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white" height="32" alt="Prisma"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/GSAP-00D084?logo=gsap&logoColor=white" height="32" alt="GSAP"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" height="32" alt="Express"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white" height="32" alt="MongoDB"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white" height="32" alt="PostgreSQL"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" height="32" alt="MySQL"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python"/></td></tr><tr><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-plain.svg" height="32" alt="C++"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" height="32" alt="Go"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" height="32" alt="Nginx"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg" height="32" alt="Flask"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original-wordmark.svg" height="32" alt="FastAPI"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" height="32" alt="MySQL"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" height="32" alt="PostgreSQL"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original-wordmark.svg" height="32" alt="Redis"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" height="32" alt="MongoDB"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg" height="32" alt="TensorFlow"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original-wordmark.svg" height="32" alt="Keras"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original-wordmark.svg" height="32" alt="PyTorch"/></td></tr><tr><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" height="32" alt="Pandas"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tableau/tableau-original.svg" height="32" alt="Tableau"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" height="32" alt="Docker"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original-wordmark.svg" height="32" alt="Kubernetes"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="32" alt="Jenkins"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" height="32" alt="Git"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" height="32" alt="GitHub"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original-wordmark.svg" height="32" alt="Azure"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="32" alt="AWS"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" height="32" alt="Visual Studio"/></td></table>
-
- **<h3 align="left">GitHub Stats</h3>**
-
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shamiulshifat&theme=react&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=false&count_private=true&line_height=23" alt="GitHub stats Card" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=shamiulshifat&theme=react&hide_border=false&date_format=M+j%5B%2C+Y%5D&mode=daily&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&card_height=200" alt="GitHub streak Card" />
+<p align="center">
+  <a href="https://shamiulshifat.com">
+    <img src="./assets/hero.svg" alt="Shamiul Shifat: An engineer's mind. A traveller's eye. Lead AI Platform Engineer at Betterdata AI." width="100%"/>
+  </a>
 </p>
 
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=shamiulshifat&theme=react&hide_title=false&layout=compact&langs_count=6&hide_progress=false&card_width=400" alt="GitHub top-langs Card" />
+<p align="center">
+  <a href="https://shamiulshifat.com">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=720&lines=Shipping+synthetic+data+platforms+from+research+to+production;Kubernetes+%C2%B7+GitOps+%C2%B7+GPUs+%C2%B7+air-gapped+deployments;Strong+platforms+are+trust+systems.;Debugging+pipelines+by+day%2C+collecting+stories+by+flight." alt="Typing animation: what I work on"/>
+  </a>
 </p>
 
+<p align="center">
+  <a href="https://shamiulshifat.com"><img src="https://img.shields.io/badge/shamiulshifat.com-101935?style=for-the-badge&logo=googlechrome&logoColor=F5B544" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/shamiul-islam-shifat"><img src="https://img.shields.io/badge/LinkedIn-101935?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" alt="LinkedIn"/></a>
+  <a href="https://www.kaggle.com/shamiulislamshifat"><img src="https://img.shields.io/badge/Kaggle-101935?style=for-the-badge&logo=kaggle&logoColor=5EEAD4" alt="Kaggle"/></a>
+  <a href="https://www.instagram.com/shamiul_islam_shifat/"><img src="https://img.shields.io/badge/Instagram-101935?style=for-the-badge&logo=instagram&logoColor=F5B544" alt="Instagram"/></a>
+  <a href="https://www.behance.net/shamiulshifat"><img src="https://img.shields.io/badge/Behance-101935?style=for-the-badge&logo=behance&logoColor=F5B544" alt="Behance"/></a>
+</p>
+
+<br/>
+
+## `$ whoami`
+
+I'm a **Lead AI Platform Engineer at [Betterdata AI](https://betterdata.ai)** in Singapore, working remotely from Dhaka. I've been there since 2022, when I joined as a trainee. I designed and built Betterdata's software and MLOps architecture, which covers ingestion, generative training, generation, evaluation and serving. I've shipped it to public clouds, private clouds and on-premises environments. I also worked on the platform's security architecture and its approval with Singapore's IMDA.
+
+Off the keyboard I travel, take photos and write.
+
+```yaml
+name:        Shamiul Shifat
+role:        Lead AI Platform Engineer @ Betterdata AI
+base:        Dhaka, BD  ⇄  Singapore (remote)
+builds:      [synthetic-data platforms, MLOps, privacy-preserving AI, guardrails & evals]
+believes:    "Strong platforms are not just technical artifacts. They are trust systems."
+learning:    [distributed GPU scheduling, agent orchestration inside privacy boundaries]
+off_duty:    [travel, photography, storytelling]
+fun_fact:    "Once fixed a code bug on a ferry, mid-cyclone, to calm my nerves."
+```
+
+<br/>
+
+<p align="center">
+  <img src="./assets/boarding-pass.svg" alt="Boarding pass: Shamiul Shifat, flight BD-2022 from Research to Production. Class: synthetic data. Gate: K8s and GitOps. Seat: Lead AI Platform. Boarding: always. Passport stamps VN, PH, CN; 11 places and counting." width="88%"/>
+</p>
+
+<br/>
+
+## 🛰️ The flight path: what I build
+
+Every system I build follows the same route: take sensitive data in, let only safe synthetic data out, and keep evidence for every step.
+
+```mermaid
+flowchart LR
+    A[("🔒 Sensitive<br/>data")] --> B["Ingest"]
+    B --> C["Generative<br/>training"]
+    C --> D["Synthetic<br/>generation"]
+    D --> E{"Evaluate<br/>fidelity · privacy · fairness"}
+    E -- pass --> F["Guardrails<br/>& approvals"]
+    E -- fail --> C
+    F --> G[["🚀 Serve"]]
+    G -.-> H["☁️ Public cloud"]
+    G -.-> I["🏢 Private cloud"]
+    G -.-> J["🛡️ On-prem / air-gapped"]
+```
+
+<br/>
+
+## 🛫 Departures board
+
+| Flight | Destination | Stack | What it does |
+|:--|:--|:--|:--|
+| `K8-001` | **[Microk8s + Kubeflow](https://github.com/shamiulshifat/Microk8s-plus-kubeflow)** | K8s · Kubeflow | A tested recipe for setting up MicroK8s with Kubeflow. |
+| `AR-002` | **[Argo on MicroK8s](https://github.com/shamiulshifat/Argo-on-Microk8s)** | Argo · Shell | Argo Workflows and CD running on a MicroK8s cluster. |
+| `CL-003` | **[LearnCloud](https://github.com/shamiulshifat/LearnCloud)** | JavaScript | An interactive walkthrough of how the cloud works. |
+| `IO-004` | **[Screenly](https://github.com/shamiulshifat/Screenly)** | Swift · macOS | A native screen recorder for the Mac. |
+| `NL-005` | **[Sarcasm Detector](https://github.com/shamiulshifat/sarcasm-detector-on-news-headline-with-EDA-and-RNN)** | TensorFlow · BiLSTM | Spots sarcasm in news headlines, with full EDA. |
+| `TS-006` | **[Stock Forecasting with Prophet](https://github.com/shamiulshifat/Time-series-Analysis-Using-Facebook-Prophet-Algorithm-Alg)** | Python · Prophet | Forecasts Google's stock price with a time-series model. |
+
+<sub>✈️ More flights are taxiing on private runways: synthetic data for rare events, an AI planner for solo travellers, and more.</sub>
+
+<br/>
+
+## ✍️ Field notes
+
+Long-form writing on running AI platforms where trust matters. Read the full collection at **[shamiulshifat.com/writing](https://shamiulshifat.com/writing)**.
+
+- 📡 [Securing Air-Gapped Synthetic Data Platforms in the Enterprise](https://shamiulshifat.com/writing/securing-air-gapped-synthetic-data-platforms) · *21 min*
+- 🤖 [AI Agents and Orchestration Inside Privacy Boundaries](https://shamiulshifat.com/writing/ai-agents-orchestration-privacy) · *14 min*
+- 🗼 [Enterprise AI Control Towers: Governance That Reaches the Runtime](https://shamiulshifat.com/writing/enterprise-ai-control-towers-governance) · *14 min*
+- ⚖️ [Fairness and Bias in Synthetic Data: Evidence Before Assurance](https://shamiulshifat.com/writing/fairness-bias-synthetic-data) · *13 min*
+- 🏗️ [Building AI Platforms at Scale](https://shamiulshifat.com/writing/ai-platforms-at-scale) · *14 min*
+- 🧳 [Engineering Lessons from Travel](https://shamiulshifat.com/writing/engineering-lessons-from-travel) · *12 min*
+
+<br/>
+
+## 🧰 Carry-on
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,go,bash,cpp,kotlin,swift&theme=dark" alt="Languages: Python, Go, Bash, C++, Kotlin, Swift"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,postgres,redis,sklearn&theme=dark" alt="ML and data: PyTorch, TensorFlow, FastAPI, PostgreSQL, Redis, scikit-learn"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,githubactions,jenkins,nginx&theme=dark" alt="Platform: Kubernetes, Docker, Linux, GitHub Actions, Jenkins, Nginx"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,git,vscode&theme=dark" alt="Cloud and tools: AWS, Azure, GCP, Git, VS Code"/>
+</p>
+
+<p align="center"><sub>Also in the bag: Argo Workflows · GitOps · Apache Spark · MinIO / S3 · GPU scheduling · observability · container security scanning</sub></p>
+
+<br/>
+
+## 📸 Off the clock
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>🌏 Travel</b><br/>
+      <sub>11 places and counting: Vietnam, the Philippines, China and more. Travel broadens how I see things.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>📷 Photography</b><br/>
+      <sub>It's where I make room for a slower kind of curiosity. Photography trains my attention.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>🖋️ Storytelling</b><br/>
+      <sub>I pair technical rigour with precise writing. Telling the story well is how the message gets through.</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <i>“Engineering with care. Exploring with curiosity.”</i>
+  <br/><br/>
+  <a href="https://shamiulshifat.com/contact"><b>Let's make something worth building →</b></a>
+  <br/><br/>
+  <sub>Always building. Always becoming. 🦆 <i>Pip says hi.</i></sub>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=shamiulshifat&label=passengers%20boarded&color=101935&style=flat-square" alt="Profile views"/>
+</p>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Shamiul Shifat: Systems &amp; Stories</title>
+  <desc id="desc">An engineer's mind. A traveller's eye. Lead AI Platform Engineer at Betterdata AI. A flight path from Dhaka to Singapore above a data pipeline: ingest, train, generate, evaluate, guard, serve.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#101935"/>
+      <stop offset="1" stop-color="#1A1230"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#F5B544"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5B544" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#F5B544" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .fade { animation: in 1s ease-out backwards; }
+      .d1 { animation-delay: .1s } .d2 { animation-delay: .4s } .d3 { animation-delay: .8s } .d4 { animation-delay: 1.2s }
+      @keyframes in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+      .route { stroke-dasharray: 6 8; animation: dash 1.6s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28 } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9 } 50% { transform: scale(1.8); opacity: 0 } }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="440" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="440" rx="22" fill="url(#grid)"/>
+  <circle cx="930" cy="150" r="220" fill="url(#glowAmber)"/>
+  <circle cx="160" cy="380" r="260" fill="url(#glowTeal)"/>
+
+  <!-- Left: identity -->
+  <g class="fade d1">
+    <text x="64" y="78" class="mono" font-size="14" letter-spacing="4" fill="#5EEAD4">SYSTEMS &amp; STORIES</text>
+    <text x="292" y="78" class="mono" font-size="14" letter-spacing="2" fill="#7C86A8">· DHAKA ⇄ SINGAPORE</text>
+  </g>
+  <g class="fade d2">
+    <text x="60" y="152" class="serif" font-size="68" font-weight="700" fill="#F4F1EA">Shamiul Shifat</text>
+  </g>
+  <g class="fade d3">
+    <text x="64" y="200" class="serif" font-size="26" font-style="italic" fill="url(#ink)">An engineer's mind. A traveller's eye.</text>
+    <text x="64" y="244" class="sans" font-size="17" fill="#B8C0DA">Lead AI Platform Engineer @ Betterdata AI</text>
+    <text x="64" y="270" class="sans" font-size="17" fill="#B8C0DA">I build AI systems people can trust<tspan fill="#F5B544" class="blink">_</tspan></text>
+  </g>
+
+  <!-- Right: flight route DAC -> SIN -->
+  <g class="fade d4">
+    <path id="flight" d="M760 222 Q 925 40 1100 206" fill="none" stroke="#F5B544" stroke-opacity="0.85" stroke-width="2" class="route"/>
+    <circle cx="760" cy="222" r="6" fill="#F5B544"/>
+    <circle cx="760" cy="222" r="6" fill="#F5B544" class="pulse"/>
+    <circle cx="1100" cy="206" r="6" fill="#5EEAD4"/>
+    <circle cx="1100" cy="206" r="6" fill="#5EEAD4" class="pulse"/>
+    <text x="760" y="252" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#F4F1EA">DAC</text>
+    <text x="760" y="270" text-anchor="middle" class="mono" font-size="10" letter-spacing="1" fill="#7C86A8">HOME BASE</text>
+    <text x="1100" y="236" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#F4F1EA">SIN</text>
+    <text x="1100" y="254" text-anchor="middle" class="mono" font-size="10" letter-spacing="1" fill="#7C86A8">BETTERDATA</text>
+    <g>
+      <path d="M-11 -4 L8 0 L-11 4 L-7 0 Z" fill="#F4F1EA"/>
+      <animateMotion dur="6s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#flight"/>
+      </animateMotion>
+    </g>
+    <text x="930" y="96" text-anchor="middle" class="mono" font-size="11" letter-spacing="2" fill="#7C86A8">11 PLACES &amp; COUNTING</text>
+  </g>
+
+  <!-- Bottom: the pipeline I build -->
+  <g class="fade d4">
+    <line x1="110" y1="360" x2="1090" y2="360" stroke="#2A3557" stroke-width="2"/>
+    <path id="pipe" d="M110 360 H1090" fill="none"/>
+    <circle r="4" fill="#5EEAD4">
+      <animateMotion dur="5s" repeatCount="indefinite"><mpath href="#pipe"/></animateMotion>
+    </circle>
+    <circle r="4" fill="#F5B544">
+      <animateMotion dur="5s" begin="2.5s" repeatCount="indefinite"><mpath href="#pipe"/></animateMotion>
+    </circle>
+
+    <g class="mono" font-size="12" letter-spacing="2" text-anchor="middle" fill="#B8C0DA">
+      <circle cx="110" cy="360" r="9" fill="#0B1020" stroke="#5EEAD4" stroke-width="2"/>
+      <text x="110" y="394">INGEST</text>
+      <circle cx="306" cy="360" r="9" fill="#0B1020" stroke="#5EEAD4" stroke-width="2"/>
+      <text x="306" y="394">TRAIN</text>
+      <circle cx="502" cy="360" r="9" fill="#0B1020" stroke="#8FD9B6" stroke-width="2"/>
+      <text x="502" y="394">GENERATE</text>
+      <circle cx="698" cy="360" r="9" fill="#0B1020" stroke="#C3C97E" stroke-width="2"/>
+      <text x="698" y="394">EVALUATE</text>
+      <circle cx="894" cy="360" r="9" fill="#0B1020" stroke="#E5BB5A" stroke-width="2"/>
+      <text x="894" y="394">GUARD</text>
+      <circle cx="1090" cy="360" r="9" fill="#0B1020" stroke="#F5B544" stroke-width="2"/>
+      <text x="1090" y="394">SERVE</text>
+    </g>
+    <text x="600" y="326" text-anchor="middle" class="mono" font-size="11" letter-spacing="3" fill="#56618A">SYNTHETIC DATA · PRIVACY · PERSPECTIVE</text>
+  </g>
+</svg>
