@@ -47,7 +47,7 @@ GitHub renders the Mermaid diagram ("The flight path") natively.
 ## Content sources
 
 - Biography, taglines and essays come from shamiulshifat.com (`/about`, `/ai-platform`, `/writing`). The essay list is kept by hand, because the site's `rss.xml` currently builds its links on `example.com`.
-- The "Departures board" lists **public, non-fork** repos only, so every link works for visitors. Before adding a repo, check that it is public.
+- The "Departures board" in `../README.md` is the career timeline from shamiulshifat.com/about, newest first. When the role changes, add a row at the top, move 🟢 **Boarding** to it, and mark the previous row ✅ Landed. Keep it in step with the About page.
 
 ## Removal
 
