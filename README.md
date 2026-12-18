@@ -67,16 +67,21 @@ flowchart LR
 
 ## 🛫 Departures board
 
-| Flight | Destination | Stack | What it does |
-|:--|:--|:--|:--|
-| `K8-001` | **[Microk8s + Kubeflow](https://github.com/shamiulshifat/Microk8s-plus-kubeflow)** | K8s · Kubeflow | A tested recipe for setting up MicroK8s with Kubeflow. |
-| `AR-002` | **[Argo on MicroK8s](https://github.com/shamiulshifat/Argo-on-Microk8s)** | Argo · Shell | Argo Workflows and CD running on a MicroK8s cluster. |
-| `CL-003` | **[LearnCloud](https://github.com/shamiulshifat/LearnCloud)** | JavaScript | An interactive walkthrough of how the cloud works. |
-| `IO-004` | **[Screenly](https://github.com/shamiulshifat/Screenly)** | Swift · macOS | A native screen recorder for the Mac. |
-| `NL-005` | **[Sarcasm Detector](https://github.com/shamiulshifat/sarcasm-detector-on-news-headline-with-EDA-and-RNN)** | TensorFlow · BiLSTM | Spots sarcasm in news headlines, with full EDA. |
-| `TS-006` | **[Stock Forecasting with Prophet](https://github.com/shamiulshifat/Time-series-Analysis-Using-Facebook-Prophet-Algorithm-Alg)** | Python · Prophet | Forecasts Google's stock price with a time-series model. |
+<sub>Every stop so far, from <a href="https://shamiulshifat.com/about">shamiulshifat.com/about</a>. Most recent departure first.</sub>
 
-<sub>✈️ More flights are taxiing on private runways: synthetic data for rare events, an AI planner for solo travellers, and more.</sub>
+| When | Flight | Destination | Status |
+|:--|:--|:--|:--|
+| `2026 → now` | `BDA-26` | **Lead AI Platform Engineer** · Betterdata AI, Singapore (remote)<br/><sub>Taking AI platform infrastructure from research to production. Reliable MLOps, secure deployment paths, synthetic data for enterprises.</sub> | 🟢 **Boarding** |
+| `2022 → 2026` | `BDA-22` | **Machine Learning Engineer** · Betterdata AI<br/><sub>Designed and built the software and MLOps architecture: ingestion, generative training, generation, evaluation and serving. Led customer deployments on public cloud, private cloud and on-premises. Worked on the security architecture behind the IMDA approval.</sub> | ✅ Landed |
+| `2022` | `BDA-T1` | **ML Engineer Trainee** · Betterdata AI<br/><sub>Started as a trainee and was promoted to full-time engineer.</sub> | ✅ Landed |
+| `2015 → 2022` | `RSH-15` | **Data Science & Deep Learning Researcher** · Independent, Rajshahi<br/><sub>Self-directed deep learning: CNNs, NLP, time series and Kaggle competitions.</sub> | ✅ Landed |
+| `2020` | `QTM-20` | **Data Analyst Intern** · Quantium (virtual, London)<br/><sub>A 12-week data analytics programme.</sub> | ✅ Landed |
+| `2020` | `MSF-20` | **Engineering Virtual Experience** · Microsoft<br/><sub>A 12-week engineering programme.</sub> | ✅ Landed |
+| `2019 → 2020` | `UF-30` | **International Ambassador** · United For 2030, London | ✅ Landed |
+| `2018 → 2019` | `HLT-18` | **Campus Director** · Hult Prize Foundation, RUET<br/><sub>Formally recognised for leadership and community mobilisation.</sub> | ✅ Landed |
+| `2016 → 2021` | `RUET-16` | **BE, Electronics & Telecommunication Engineering** · RUET<br/><sub>First Class. Research on AI for next-generation wireless communication.</sub> | 🎓 Landed |
+
+<sub>🧳 Layovers along the way: volunteering with IEEE RUET, the Innovation Society of RUET, ESR and IQAC, plus certifications from DeepLearning.AI, IBM, Google and Yale.</sub>
 
 <br/>
 
